@@ -1,0 +1,19 @@
+.venv
+
+# Environment
+.env
+__pycache__/
+*.pyc
+
+# Data files
+data/
+outputs/
+transcripts/
+*.csv
+*.xlsx
+*.json
+
+# OS / IDE
+.vscode/
+.idea/
+.DS_Store
